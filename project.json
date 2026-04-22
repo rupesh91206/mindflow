@@ -1,0 +1,25 @@
+{
+  "overview": "Mindflow is a high-converting landing page for a focus and productivity app that combines intelligent time-blocking with an ambient AI companion. The page is designed to convert visitors in under 5 seconds with a sharp hero, social proof, feature breakdown, objection handling, and well-placed CTAs throughout.",
+  "features": [
+    "Hero section with value proposition visible in 5 seconds",
+    "Sticky navigation with smooth scroll and dark mode toggle",
+    "Social proof: testimonials, metrics, and integration logos",
+    "How It Works 3-step walkthrough and feature grid",
+    "FAQ accordion for objection handling",
+    "Trust signals and security badges",
+    "Repeated CTAs with hover micro-interactions",
+    "Scroll-triggered animations and count-up metrics",
+    "Fully responsive mobile-first design with hamburger nav"
+  ],
+  "category": "marketing",
+  "tags": [
+    "landing-page",
+    "productivity",
+    "ai",
+    "conversion",
+    "tailwind",
+    "react",
+    "animations"
+  ],
+  "last_updated": "2026-04-22T06:18:07.924Z"
+}
